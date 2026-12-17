@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Su vs Vijay 💗</title>
+<meta name="claude:search" content="A cute cartoon apology game. The player playfully bonks, kicks and throws soft things at a crying chibi character until he hides behind a black cat, then gets a sweet message. Pastel slapstick tap game.">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffe3ee;--card:#fff8fb;--ink:#4a2040;--pink:#ff6f9f;--mint:#bdeedb;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#2b1630;--card:#3d2244;--ink:#ffe6f1;--mint:#2f6656}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#2b1630;--card:#3d2244;--ink:#ffe6f1;--mint:#2f6656}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:600 16px Nunito,system-ui,sans-serif;text-align:center}
+main{max-width:420px;margin:auto;padding:14px}
+h1,h2{font-family:Chewy,cursive;font-weight:400}
+h1{font-size:2rem}
+.bar{height:16px;background:var(--card);border-radius:9px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;width:100%;background:var(--pink);transition:width .3s}
+#stage{position:relative;height:320px;background:var(--card);border-radius:32px;overflow:hidden}
+#say{position:absolute;top:10px;left:10px;right:10px;background:var(--mint);border-radius:18px;padding:8px;min-height:40px}
+svg{position:absolute;bottom:0;width:51%;transform-origin:50% 100%;overflow:visible}
+#v{right:0}#su{left:0;animation:idle 1.6s ease-in-out infinite}
+#su.bump{animation:bump .8s}
+@keyframes bump{30%{scale:-1 1}65%{scale:-1 1;translate:75px 0}90%{scale:-1 1}}
+@keyframes idle{50%{translate:0 -5px}}
+#su.lunge{animation:lunge .6s}
+@keyframes lunge{50%{translate:45px -18px;rotate:10deg}}
+#arm{transform-origin:128px 150px}
+.lunge #arm,.toss #arm{animation:swing .5s}
+@keyframes swing{30%{transform:rotate(-80deg)}70%{transform:rotate(25deg)}}
+.ouch{animation:ouch .45s}
+@keyframes ouch{25%{transform:rotate(-14deg) scale(1.08,.88)}60%{transform:rotate(10deg)}}
+.fx{position:absolute;z-index:2;font-size:44px;pointer-events:none;left:36%;top:55%}
+.throw{animation:fly .5s linear forwards}
+@keyframes fly{50%{translate:0 -80px}to{left:65%;top:48%;rotate:720deg}}
+.strike{animation:strike .5s ease-in forwards}
+@keyframes strike{60%,to{left:60%;top:var(--y);scale:1.4}}
+.pow{left:64%;top:42%;animation:pow .5s forwards}
+@keyframes pow{from{scale:.3}to{scale:1.6;opacity:0}}
+.tear{animation:drip .9s infinite ease-in}
+@keyframes drip{to{transform:translateY(45px);opacity:0}}
+.btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+button{font:800 15px Nunito,sans-serif;color:var(--ink);background:var(--card);border:3px solid var(--pink);border-radius:20px;padding:10px 4px;cursor:pointer;touch-action:manipulation}
+button:active{transform:scale(.93)}
+button b{display:block;font-size:28px}
+.hide{display:none!important}
+#end{background:var(--card);border-radius:32px;padding:20px;margin-top:12px}
+#end p{margin:10px 0}
+#end button{width:100%;margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style>
+</head>
+<body>
+<main>
+<h1 id="title">Su, bonk your Vijay 💗</h1>
+<div id="hpw"><div class="bar" role="img" aria-label="Vijay's energy"><i id="hp"></i></div><small>Vijay’s energy</small></div>
+<div id="stage">
+<div id="say" aria-live="polite">Su… are you mad at me? 🥺 Okay. I deserve it.</div>
+<svg id="su" viewBox="0 0 200 220" aria-label="Cartoon Su">
+<circle cx="48" cy="35" r="23" fill="#5a2d35"/><circle cx="152" cy="35" r="23" fill="#5a2d35"/><circle cx="96" cy="88" r="72" fill="#5a2d35"/>
+<ellipse cx="82" cy="208" rx="16" ry="10" fill="#c2355f"/><ellipse cx="120" cy="208" rx="16" ry="10" fill="#c2355f"/>
+<path d="M78 135H124L150 204Q100 218 52 204Z" fill="#ff6f9f"/>
+<circle cx="108" cy="92" r="58" fill="#f7c6a0"/>
+<path d="M46 92Q40 26 105 28Q165 30 168 88Q140 74 128 48Q100 82 46 92Z" fill="#5a2d35"/>
+<path d="M152 22l-18-10v22zM152 22l18-10v22z" fill="#ff6f9f"/>
+<g fill="#2c1a20"><circle cx="105" cy="96" r="9"/><circle cx="145" cy="96" r="9"/><g fill="#fff"><circle cx="109" cy="93" r="3.5"/><circle cx="149" cy="93" r="3.5"/></g></g>
+<path id="brow" d="M94 76l22 9M156 76l-22 9" stroke="#4a2040" stroke-width="5" stroke-linecap="round"/>
+<g fill="#ff7d9c" opacity=".6"><ellipse cx="92" cy="115" rx="12" ry="7"/><ellipse cx="154" cy="115" rx="9" ry="7"/></g>
+<path id="smouth" d="M115 130Q126 119 137 130" fill="none" stroke="#4a2040" stroke-width="5" stroke-linecap="round"/>
+<g id="arm"><path d="M128 150L168 162" stroke="#f7c6a0" stroke-width="17" stroke-linecap="round"/></g>
+</svg>
+<svg id="v" viewBox="0 0 200 220" aria-label="Cartoon Vijay">
+<ellipse cx="78" cy="208" rx="18" ry="10" fill="#4a2040"/><ellipse cx="122" cy="208" rx="18" ry="10" fill="#4a2040"/>
+<rect x="62" y="135" width="76" height="72" rx="30" fill="#7cb8f5"/>
+<circle cx="100" cy="85" r="66" fill="#f2b98d"/>
+<path d="M35 80Q30 15 100 16Q172 15 166 82Q140 45 112 52Q120 38 105 34Q85 62 35 80Z" fill="#2c1a20"/>
+<g id="eyes" fill="#2c1a20" transform="translate(-14)"><circle cx="75" cy="92" r="10"/><circle cx="125" cy="92" r="10"/><g fill="#fff"><circle cx="79" cy="88" r="4"/><circle cx="129" cy="88" r="4"/></g></g>
+<g fill="#ff7d9c" opacity=".6"><ellipse cx="60" cy="112" rx="13" ry="8"/><ellipse cx="140" cy="112" rx="13" ry="8"/></g>
+<path id="mouth" transform="translate(-14)" d="M86 122Q100 134 114 122" fill="none" stroke="#4a2040" stroke-width="5" stroke-linecap="round"/>
+<g id="tears" class="hide" fill="#63c7ff" transform="translate(-14)"><path class="tear" d="M70 103q-10 17 0 19q10-2 0-19"/><path class="tear" style="animation-delay:.4s" d="M130 103q-10 17 0 19q10-2 0-19"/></g>
+<g id="aid" class="hide" transform="rotate(-25 135 55)"><rect x="115" y="48" width="40" height="15" rx="7" fill="#ffd9a0"/><rect x="129" y="48" width="12" height="15" fill="#f0b870"/></g>
+<g id="cat" class="hide">
+<path d="M70 150L68 112L87 128Q100 123 113 128L132 112L130 150Q132 176 100 176Q68 176 70 150Z" fill="#17131c"/>
+<rect x="80" y="165" width="40" height="42" rx="18" fill="#17131c"/>
+<g fill="#ffe25a"><circle cx="87" cy="147" r="8"/><circle cx="113" cy="147" r="8"/></g>
+<g fill="#000"><ellipse cx="87" cy="147" rx="3" ry="6"/><ellipse cx="113" cy="147" rx="3" ry="6"/></g>
+<path d="M96 158h8l-4 5z" fill="#ff7d9c"/>
+<circle cx="66" cy="172" r="13" fill="#f2b98d"/><circle cx="134" cy="172" r="13" fill="#f2b98d"/>
+</g>
+</svg>
+</div>
+<div class="btns" id="btns">
+<button data-e="✋"><b>✋</b>Slap</button><button data-e="🦶"><b>🦶</b>Kick</button><button data-e="🥊"><b>🥊</b>Punch</button>
+<button data-e="🩴"><b>🩴</b>Chappal</button><button data-e="🍅"><b>🍅</b>Tomato</button><button data-e="🧸"><b>🧸</b>Teddy</button>
+</div>
+<section id="end" class="hide">
+<h2>Game over 🐾</h2>
+<p><strong>Vijay is very hurt, but still he loves you.</strong></p>
+<p>I’m sorry, Su. You can be mad, and I’ll still be right here, saving the last booty bump for you. 🤍</p>
+<p><strong>I’m sorry for everything, Su… but can you hit me with your booty now? 😬</strong></p>
+<button id="bump">🍑 Booty bump him</button>
+<button id="text">💌 Copy a reply for Vijay</button>
+<p id="msg" class="hide" style="user-select:all"></p>
+<button id="again">Play again</button>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const lines=["Owwie! 😣","My cheek! It was my cute one!","Sorry Su, sorry sorry!","Waaah 😭","Even your bonks are pretty…","I’ll buy you chocolate! 🍫","Not the hair!","I still love you though 🥺","Okay, I earned that one.","My heart is soft, be gentle!"];
+let hp=100,n=0,ac,busy=false;
+function mood(happy){$('brow').style.display=happy?'none':'';$('smouth').setAttribute('d',happy?'M115 123Q126 138 137 123':'M115 130Q126 119 137 130')}
+function beep(f){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.frequency.setValueAtTime(f,ac.currentTime);o.frequency.exponentialRampToValueAtTime(f/3,ac.currentTime+.2);g.gain.setValueAtTime(.15,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.2);o.start();o.stop(ac.currentTime+.2)}catch(e){}}
+function fx(e,c,y){const s=document.createElement('span');s.className='fx '+c;s.textContent=e;s.style.setProperty('--y',y);$('stage').append(s);setTimeout(()=>s.remove(),500)}
+function attack(e){const hit='✋🦶🥊'.includes(e),u=$('su');u.classList.remove('lunge','toss');u.getBoundingClientRect();u.classList.add(hit?'lunge':'toss');fx(e,hit?'strike':'throw',e==='🦶'?'70%':'45%')}
+function bounce(){const v=$('v');v.classList.remove('ouch');v.getBoundingClientRect();v.classList.add('ouch')}
+function finish(){$('btns').classList.add('hide');$('end').classList.remove('hide');$('end').scrollIntoView({behavior:'smooth'})}
+document.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{
+ if(hp<=0||busy)return;
+ busy=true;attack(b.dataset.e);
+ setTimeout(()=>{busy=false;fx('💥','pow');beep(500+Math.random()*300);bounce();n++;
+ hp=Math.max(0,hp-7);$('hp').style.width=hp+'%';
+ $('say').textContent=lines[n%lines.length];
+ if(n>1)$('tears').classList.remove('hide');
+ if(n>3)$('mouth').setAttribute('d','M86 130Q100 115 114 130');
+ if(n>6)$('aid').classList.remove('hide');
+ if(!hp){$('cat').classList.remove('hide');$('say').textContent='STOP! 🙀 I have the kitty! You can’t hit the kitty!';beep(900);
+  $('btns').classList.add('hide');mood(true);setTimeout(finish,2600)}
+ },450)
+});
+$('text').onclick=async()=>{const t="Okay Vijay, I bonked you "+n+" times. You and the kitty may have one booty bump 🐈‍⬛💗";
+ $('msg').textContent=t;$('msg').classList.remove('hide');
+ try{await navigator.clipboard.writeText(t);$('text').textContent='Copied! Now send it to him 💗'}catch(e){$('text').textContent='Press and hold the note to copy'}};
+$('bump').onclick=()=>{if(busy)return;busy=true;const u=$('su');u.classList.remove('lunge','toss','bump');u.getBoundingClientRect();u.classList.add('bump');$('cat').classList.add('hide');$('stage').scrollIntoView({behavior:'smooth'});
+ setTimeout(()=>{fx('💥','pow');beep(300);bounce();$('say').textContent='BOING! 🍑 Okay… best hit of the day 😳';busy=false},520)};
+$('again').onclick=()=>{$('su').classList.remove('bump');hp=100;n=0;mood(false);$('hp').style.width='100%';['tears','aid','cat','end'].forEach(i=>$(i).classList.add('hide'));$('btns').classList.remove('hide');$('mouth').setAttribute('d','M86 122Q100 134 114 122');$('say').textContent='Again?! 🥺 Okay… I love you.';scrollTo(0,0)};
+</script>
+</body>
+</html>
